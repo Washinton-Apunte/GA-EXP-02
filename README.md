@@ -1,6 +1,7 @@
 # GA-EXP-02: Coevaluación de exposiciones
 
 Aplicaciones Distribuidas (ISR-701), UTEQ
+
 Estudiante: Washington German Apunte Pazmiño, paralelo B
 
 ## Compilación
