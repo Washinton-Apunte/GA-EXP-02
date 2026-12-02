@@ -2,8 +2,6 @@
 % PLANTILLA -- INFORME DE COEVALUACION DE EXPOSICIONES (GA-EXP-02 - FORM)
 % Aplicaciones Distribuidas (ISR-701) -- UTEQ -- SPA 2026-2027
 % Compilacion: pdflatex -> pdflatex
-% Instrucciones: copie el bloque "INFORME DE UN EQUIPO" una vez por cada
-% equipo observado (todos menos el suyo) y reemplace los textos entre [ ].
 %============================================================
 \documentclass[11pt,a4paper]{article}
 
@@ -12,7 +10,7 @@
 \usepackage[spanish,es-tabla,es-noquoting]{babel}
 \usepackage{lmodern}
 \usepackage{microtype}
-\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.2cm]{geometry}
+\usepackage[a4paper,top=2.0cm,bottom=2.0cm,left=2.3cm,right=2.1cm]{geometry}
 \usepackage[table]{xcolor}
 \usepackage{tabularx}
 \usepackage{array}
@@ -25,8 +23,8 @@
 \definecolor{uteqGray}{HTML}{F3F4F6}
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
-\renewcommand{\arraystretch}{1.3}
+\setlength{\parskip}{4pt}
+\renewcommand{\arraystretch}{1.22}
 \newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
 \newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
 \newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
@@ -37,44 +35,120 @@
 \begin{center}
 	{\Large\bfseries\color{uteqBlue} Informe de coevaluación de exposiciones}\\[4pt]
 	{\large Aplicaciones Distribuidas (ISR-701) --- GA-EXP-02 - FORM}\\[4pt]
-	Evaluador: [Nombre completo] \quad $\cdot$ \quad Equipo: [Nombre del equipo] (tema [T?]) \quad $\cdot$ \quad Fecha de la sesión: [dd/mm/aaaa]
+	Evaluador: Washington German Apunte Pazmiño \quad $\cdot$ \quad Equipo: Grupo CMM (tema T5) \quad $\cdot$ \quad Fecha de la sesión: 26/11/2026 y 03/12/2026
 \end{center}
 
 %============================================================
-% INFORME DE UN EQUIPO (copiar este bloque por cada equipo observado)
+% INFORME DEL EQUIPO 1: BMRZ
 %============================================================
-\section{Equipo [nombre] --- [T?] [título del tema]}
+\section{Equipo BMRZ --- T1 Llamada a Procedimiento Remoto (RPC)}
 
-\textbf{Hora de inicio:} [hh:mm] \quad \textbf{Hora de fin:} [hh:mm] \quad \textbf{Duración:} [n] min \quad \textbf{Tiempo asignado $T$:} [n] min
+\textbf{Hora de inicio:} 12:51 \quad \textbf{Hora de fin:} 13:08 \quad \textbf{Duración:} 17 min \quad \textbf{Tiempo asignado $T$:} 15 min
 
 \begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
 	\hline
 	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
 	\hline
-	D1 & Cumplimiento de la guía (10) & [0--4] & [Qué elementos de la ficha cubrió o le faltaron.] \\
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrieron los conceptos de RPC, ejemplo en vivo y comparación con REST. Faltó mostrar una prueba de error o caída del servidor en la práctica, por eso queda en 3. \\
 	\hline
-	D2 & Fundamentación conceptual (20) & [0--4] & [Conceptos explicados correctamente y errores, con diapositiva o minuto.] \\
+	D2 & Fundamentación conceptual (20) & 2 & Explicaron qué es RPC, stubs de cliente y servidor, empaquetado de datos y archivos IDL. En el diagrama del cliente dijeron que el stub ejecutaba el procedimiento en lugar de solo empaquetar y enviar la petición. \\
 	\hline
-	D3 & Desarrollo técnico y demostración (15) & [0--4] & [Qué se ejecutó, en cuántos procesos, caso de fallo; criterios de comparación.] \\
+	D3 & Desarrollo técnico y demostración (15) & 3 & Ejecutaron un ejemplo en vivo en una PC con dos procesos separados (servidor y cliente RPC) enviando parámetros y recibiendo respuesta. Compararon RPC frente a REST por tamaño de mensaje y tipo de contrato. \\
 	\hline
-	D4 & Análisis crítico y recomendación (20) & [0--4] & [Recomendación, razones, caso concreto y limitaciones.] \\
+	D4 & Análisis crítico y recomendación (20) & 3 & Compararon RPC frente a REST tomando en cuenta el tamaño de los mensajes y el tipo de contrato (IDL frente a JSON), y recomendaron usar RPC para comunicación interna de sistemas donde prima el contrato estricto. \\
 	\hline
-	D5 & Comunicación oral y visual (25) & [0--4] & [Indicadores (a) a (e); pregunta formulada y calidad de la respuesta.] \\
+	D5 & Comunicación oral y visual (25) & 3 & Tiempo cumplido ($17$ min dentro de $15 \pm 2$), diapositivas legibles, todos expusieron y respondieron bien al docente sobre idempotencia, aunque leyeron partes de las diapositivas. \\
 	\hline
-	D6 & Fuentes y créditos (10) & [0--4] & [Fuentes visibles, tipo de fuente, datos sin fuente.] \\
+	D6 & Fuentes y créditos (10) & 3 & Colocaron citas al pie y una lámina final de referencias en formato IEEE. \\
 	\hline
 \end{tabularx}
 
 \textbf{Nota sugerida:}
 \[
-	\frac{10 \cdot n_1 + 20 \cdot n_2 + 15 \cdot n_3 + 20 \cdot n_4 + 25 \cdot n_5 + 10 \cdot n_6}{4} \times \frac{10}{100} = [\text{cuenta con sus valores}] = [x.x]
+	\frac{10 \cdot 3 + 20 \cdot 2 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 3 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{280}{4} \times 0,1 = 7,0
 \]
 
-\textbf{Fortaleza:} [Qué hicieron bien y dónde, con un elemento específico.]
+\textbf{Fortaleza:} Cumplieron con el tiempo ($17$ min), expusieron todos y respondieron bien sobre la idempotencia.
 
-\textbf{Mejora:} [Qué deben cambiar y cómo, con un elemento específico.]
+\textbf{Mejora:} Aclarar bien la función del stub en el diagrama del cliente y mostrar una prueba de error o caída del servidor en la práctica.
 
-\textbf{Hoja de campo:} \texttt{hojas\_campo/[archivo].jpg}
+\textbf{Hoja de campo:} \texttt{hojas\_campo/grupo{1}.jpg}
+
+\clearpage
+
+%============================================================
+% INFORME DEL EQUIPO 2: LTQZ
+%============================================================
+\section{Equipo LTQZ --- T2 gRPC y Protocol Buffers}
+
+\textbf{Hora de inicio:} 13:14 \hspace{0.8em} \textbf{Hora de fin:} 13:36 \hspace{0.8em} \textbf{Duración:} 22 min \hspace{0.8em} \textbf{Tiempo asignado $T$:} 15 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 2 & Explicaron los conceptos de gRPC, casos de Netflix y comparación con YouTube, pero no ejecutaron ningún programa ni código en vivo, por eso queda en 2. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicaron archivos \texttt{.proto}, formato binario, llamadas simples mediante stubs y consistencia eventual en cachés distribuidas de Netflix. En las primeras láminas hablaron de REST y GraphQL y tuvieron dificultad para explicar el proxy local del diagrama. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 2 & Presentaron casos reales sobre fallos y tráfico masivo en Netflix (saturación de precargas y transmisiones en vivo), pero no hicieron demostración práctica ni ejecutaron código. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Compararon el sistema de microservicios de Netflix (gRPC y caché distribuida) contra YouTube, recomendando elegir cada arquitectura según las necesidades del servicio analizado (rapidez de red en plataformas de microservicios frente a procesamiento de video). \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & Todos expusieron y las diapositivas eran legibles; leyeron parte del texto y se pasaron del tiempo ($22$ min frente a $15 \pm 2$; en mi hoja marqué por error la casilla del tiempo), aunque respondieron de forma general sobre el enrutamiento del proxy local. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 2 & Citaron artículos técnicos de Netflix y estudios de Google sobre hardware de video, aunque faltó una lámina final de referencias IEEE completa. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 2 + 20 \cdot 3 + 15 \cdot 2 + 20 \cdot 3 + 25 \cdot 2 + 10 \cdot 2}{4} \times \frac{10}{100} = \frac{240}{4} \times 0,1 = 6,0
+\]
+
+\textbf{Fortaleza:} Explicaron con claridad cómo Netflix controla los tiempos límite y las cachés distribuidas en sus casos de estudio.
+
+\textbf{Mejora:} Implementar una demostración práctica en vivo ejecutando un archivo \texttt{.proto} entre cliente y servidor y apoyarse en palabras clave en las diapositivas para evitar leer el texto.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/grupo{2}.jpg}
+
+\clearpage
+
+%============================================================
+% INFORME DEL EQUIPO 3: BCM
+%============================================================
+\section{Equipo BCM --- T4 Sockets y WebSockets}
+
+\textbf{Hora de inicio:} 13:54 \hspace{0.8em} \textbf{Hora de fin:} 14:20 \hspace{0.8em} \textbf{Duración:} 26 min \hspace{0.8em} \textbf{Tiempo asignado $T$:} 15 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 4 & Cubrieron los bloques principales de la exposición: conceptos de TCP/UDP y WebSockets, explicación del código en Python, prueba funcional en vivo con dos ventanas y comparación con datos medidos y recomendación. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicaron la diferencia entre TCP (con conexión y cabecera de 20 bytes) y UDP (cabecera de 8 bytes), apertura de WebSocket y envío continuo de mensajes. Hubo una imprecisión verbal al leer 1024 bits en lugar de bytes en Python, además de aclarar enseguida el comentario sobre pérdida en UDP. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & Mostraron un código de sockets UDP en Python (sin ejecutar prueba de pérdida de paquetes) y ejecutaron una prueba en vivo con dos ventanas abiertas en un sistema web, donde el comentario apareció al instante sin recargar. No mostraron qué ocurre si se corta la red. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 3 & Compararon Polling, Long Polling y WebSocket usando datos de un estudio (unos 700 bytes de cabecera HTTP frente a 82 bytes en WebSocket), y recomendaron TCP para integridad de datos y UDP para videollamadas. \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & Todos expusieron con diapositivas legibles y respondieron bien al docente que el aviso es al instante y sirve más en edición compartida. Sin embargo, leyeron el código línea por línea y se pasaron del tiempo ($26$ min frente a $15 \pm 2$; en mi hoja marqué por error la casilla del tiempo). \\
+	\hline
+	D6 & Fuentes y créditos (10) & 3 & Citaron el estudio de Murley et al. sobre tamaño de cabeceras, aunque faltó una lámina final de referencias IEEE. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 4 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 3 + 25 \cdot 2 + 10 \cdot 3}{4} \times \frac{10}{100} = \frac{285}{4} \times 0,1 = 7,1
+\]
+
+\textbf{Fortaleza:} Demostración funcional en vivo con dos ventanas dentro de su propio sistema web donde los comentarios se actualizaron al instante.
+
+\textbf{Mejora:} Controlar el tiempo para ajustarse a los 15 minutos, explicar la lógica general del código de Python en lugar de leerlo línea por línea y simular una caída de conexión en la prueba de WebSocket.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/grupo{3}.jpg}
 
 \clearpage
 %============================================================
