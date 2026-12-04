@@ -72,6 +72,8 @@
 
 \textbf{Mejora:} Aclarar bien la función del stub en el diagrama del cliente y mostrar una prueba de error o caída del servidor en la práctica.
 
+\textbf{Participación por integrante:} Solo Dariem Benites expuso la parte práctica (mostrando el ejemplo en vivo entre cliente y servidor RPC en una PC), mientras que los demás integrantes expusieron únicamente la parte teórica de las diapositivas sin intervención práctica.
+
 \textbf{Hoja de campo:} \texttt{hojas\_campo/grupo{1}.jpg}
 
 \clearpage
@@ -109,6 +111,8 @@
 \textbf{Fortaleza:} Explicaron con claridad cómo Netflix controla los tiempos límite y las cachés distribuidas en sus casos de estudio.
 
 \textbf{Mejora:} Implementar una demostración práctica en vivo ejecutando un archivo \texttt{.proto} entre cliente y servidor y apoyarse en palabras clave en las diapositivas para evitar leer el texto.
+
+\textbf{Participación por integrante:} Ningún integrante realizó demostración práctica; todos se limitaron a exponer la teoría y los casos de estudio apoyándose en la lectura de parte del texto de las diapositivas.
 
 \textbf{Hoja de campo:} \texttt{hojas\_campo/grupo{2}.jpg}
 
@@ -148,7 +152,49 @@
 
 \textbf{Mejora:} Controlar el tiempo para ajustarse a los 15 minutos, explicar la lógica general del código de Python en lugar de leerlo línea por línea y simular una caída de conexión en la prueba de WebSocket.
 
+\textbf{Participación por integrante:} Solo Erwin Bueno presentó la parte práctica vinculada a su tema y a su proyecto de titulación (sistema web de titulación), mientras que los demás integrantes expusieron únicamente la teoría de las diapositivas.
+
 \textbf{Hoja de campo:} \texttt{hojas\_campo/grupo{3}.jpg}
+
+\clearpage
+
+%============================================================
+% INFORME DEL EQUIPO 5: SLZ
+%============================================================
+\section{Equipo SLZ --- T7 Computación Paralela y Análisis de RabbitMQ}
+
+\textbf{Fecha:} 03/12/2026 \hspace{0.8em} \textbf{Hora de inicio:} 13:27 \hspace{0.8em} \textbf{Hora de fin:} 14:29 \hspace{0.8em} \textbf{Duración:} 62 min \hspace{0.8em} \textbf{Tiempo asignado $T$:} 15 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+	\hline
+	\rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+	\hline
+	D1 & Cumplimiento de la guía (10) & 3 & Cubrieron los conceptos de paralelismo, concurrencia, RabbitMQ, prácticas en vivo, comparación con Kafka y propuesta para SGIRI, aunque faltó simular en vivo un fallo de consumidor sin \textit{ack}, por eso queda en 3. \\
+	\hline
+	D2 & Fundamentación conceptual (20) & 3 & Explicaron concurrencia frente a paralelismo, productor, \textit{exchange}, \textit{binding}, colas, consumidores, envío síncrono frente a asíncrono, transparencias, CAP/PACELC y controles \textit{ack}, \textit{nack} y \textit{prefetch}. Mostraron una consulta REST síncrona en Spring Boot en lugar de mensajería con RabbitMQ. \\
+	\hline
+	D3 & Desarrollo técnico y demostración (15) & 3 & Darwin Sánchez ejecutó una práctica en consola sobre procesamiento paralelo y Steffanny Loor realizó una práctica con RabbitMQ en su proyecto SREI (aunque con pequeños inconvenientes técnicos para mostrarla con fluidez). Explicaron en diagrama la reentrega sin \textit{ack}. \\
+	\hline
+	D4 & Análisis crítico y recomendación (20) & 4 & Compararon RabbitMQ frente a Kafka usando mediciones de estudios sobre latencia ($4{,}38$ ms frente a $83{,}27$ ms) y memoria ($29\%$ menos en Spring Boot). Recomendaron RabbitMQ para tareas que se confirman y borran en el proyecto SGIRI y analizaron el fallo real de Kodus ($900$ tareas en cola). \\
+	\hline
+	D5 & Comunicación oral y visual (25) & 2 & Todos expusieron con diapositivas legibles y sin leer; sin embargo, excedieron el tiempo asignado ($62$ min frente a $15 \pm 2$), incluyeron videos cortos que aportaron poco y cerraron con una conclusión general sin ronda de preguntas. \\
+	\hline
+	D6 & Fuentes y créditos (10) & 4 & Citaron fuentes numeradas ($[1]$ a $[23]$) en las láminas e incluyeron $6$ diapositivas finales de referencias completas en formato IEEE. \\
+	\hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+	\frac{10 \cdot 3 + 20 \cdot 3 + 15 \cdot 3 + 20 \cdot 4 + 25 \cdot 2 + 10 \cdot 4}{4} \times \frac{10}{100} = \frac{305}{4} \times 0,1 = 7,6
+\]
+
+\textbf{Fortaleza:} Exposición muy completa respaldada con datos medidos entre RabbitMQ y Kafka, análisis del incidente real de Kodus y una propuesta clara para el proyecto SGIRI.
+
+\textbf{Mejora:} Probar antes la práctica de RabbitMQ para mostrarla con mayor fluidez, retirar videos cortos que no aportan y ajustarse al tiempo asignado.
+
+\textbf{Participación por integrante:} Darwin Sánchez expuso la primera parte teórica y ejecutó la práctica con código en consola; Steffanny Loor explicó desde PACELC y realizó la práctica en su PFC SREI (Sistema de Registro de Eventos Interculturales) usando RabbitMQ; Ángel Zambrano expuso los riesgos de concurrencia, mecanismos de RabbitMQ y la propuesta para SGIRI sin parte práctica.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/grupo{5}.jpg}
 
 \clearpage
 %============================================================
